@@ -35,7 +35,7 @@ jobs:
                 run: ./gradlew build
 
             -   name: Cache Gradle dependencies
-                uses: actions/cache@v3
+                uses: actions/cache@v6
                 with:
                     path: |
                         ~/.gradle/caches
